@@ -1,0 +1,40 @@
+{
+
+  "agency_name": "Bondaruk Agency",
+
+  "owner_label": "Owner:",
+
+  "owner_name": "Yevheniia Bondaruk",
+
+  "about_title": "About Us",
+
+  "about_text": "We are a team of strategists, creators, and problem solvers committed to helping companies grow, scale, and succeed in a rapidly changing world. We don't believe in one-size-fits-all solutions. Instead, we carefully analyze your unique challenges to uncover opportunities that drive real, measurable growth.
+Our mission is to turn our clients' boldest visions into competitive advantages. We combine data-driven insights with creative execution to deliver solutions that don't just meet expectations, but redefine them.",
+
+  "industries_title": "Translation industries",
+
+  "ind_business": "Business and finance",
+
+  "ind_edu": "Education and e-learning",
+
+  "ind_tech": "Technologies and IT",
+
+"rates_title": "Our rates",
+
+"rate_standard": "Standard — $0.05/word",
+
+"rate_pro": "Expert — $0.08/word",
+
+"lang_pair_title": "Choose a language pair:",
+
+"pair_1": "Ukrainian - English",
+
+"pair_2": "Ukrainian - German",
+
+"pair_3": "Ukrainian - Polish",
+
+"btn_order": "Order a project",
+
+"btn_lang": "Change language / Change Language"
+
+}
